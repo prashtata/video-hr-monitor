@@ -24,7 +24,6 @@ This project focuses on a **frequency-domain learning approach**, where:
 
 ```mermaid
 flowchart LR
-
 A[Video Frames]
 --> B[Face + ROI Extraction]
 --> C[CHROM Signal]
@@ -32,7 +31,7 @@ A[Video Frames]
 --> E[STFT Spectrogram]
 --> F[Deep Model]
 --> G[Frequency Prediction]
---> H[HR(t)]
+--> H["HR(t)"]
 
 style F fill:#7c3aed,color:white
 ```
